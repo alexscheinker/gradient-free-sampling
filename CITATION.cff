@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: >-
+  If you use this software, please cite the paper below
+  (see preferred-citation).
+type: software
+title: gradient-free-sampling
+authors:
+  - family-names: Scheinker
+    given-names: Alexander
+    affiliation: Los Alamos National Laboratory
+repository-code: "https://github.com/alexscheinker/gradient-free-sampling"
+url: "https://alexscheinker.github.io/gradientfree.html"
+keywords:
+  - generative models
+  - diffusion models
+  - energy-based models
+  - flow matching
+  - gradient-free sampling
+  - extremum seeking
+license: MIT
+version: 0.1.0
+preferred-citation:
+  type: conference-paper
+  title: "Gradient-Free Sampling from Generative Models via Stochastic Bounded Extremum Seeking"
+  authors:
+    - family-names: Scheinker
+      given-names: Alexander
+      affiliation: Los Alamos National Laboratory
+  collection-title: "International Conference on Learning Representations (ICLR)"
+  year: 2027
+  url: "https://arxiv.org/abs/2610.04568"
+  identifiers:
+    - type: other
+      value: "arXiv:2610.04568"
+      description: arXiv preprint identifier
